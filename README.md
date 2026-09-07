@@ -1,3 +1,16 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
 # CloseLoop
 
 Quote → PDF-ready numbers → follow-up list.
@@ -26,3 +39,16 @@ python3 -m unittest test_quote.py
 
 ## Portfolio one-liner
 CloseLoop — energy quote engine; 10 W × 5 h × 10 fixtures = 500 Wh verified.
+
+## Project Structure
+
+.
+├── src/            # source code
+├── tests/          # unit tests
+├── .github/workflows/test.yml   # CI: runs tests on every push
+├── LICENSE
+└── README.md
+
+## Running
+
+python3 -m unittest discover -s tests -t .

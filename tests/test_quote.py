@@ -1,5 +1,5 @@
 import unittest
-from quote import Device, site_watt_hours, suggest_system
+from src.quote import Device, site_watt_hours, suggest_system
 
 
 class QuoteTests(unittest.TestCase):
